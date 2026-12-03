@@ -159,14 +159,14 @@ export default function FinancePage() {
       {loading ? (
         <div className="flex justify-center py-12"><div className="w-8 h-8 border-2 border-[#2878FF] border-t-transparent rounded-full animate-spin" /></div>
       ) : (
-        <div className="bg-white rounded-xl border border-gray-100 overflow-hidden">
+        <div className="bg-white rounded-xl border border-gray-100 overflow-x-auto">
           {transactions.length === 0 ? (
             <div className="p-12 text-center">
               <PieChart className="w-10 h-10 text-gray-200 mx-auto mb-3" />
               <p className="text-gray-400 text-sm">No transactions yet. Add your first one!</p>
             </div>
           ) : (
-            <table className="w-full text-sm">
+            <table className="w-full text-sm min-w-[640px]">
               <thead className="bg-gray-50 border-b border-gray-100">
                 <tr>
                   {['Date', 'Type', 'Category', 'Description', 'Project', 'Amount', ''].map(h => (

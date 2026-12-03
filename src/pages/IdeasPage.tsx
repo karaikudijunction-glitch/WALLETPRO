@@ -124,8 +124,8 @@ export default function IdeasPage() {
           ))}
         </div>
       ) : (
-        <div className="bg-white rounded-xl border border-gray-100 overflow-hidden">
-          <table className="w-full text-sm">
+        <div className="bg-white rounded-xl border border-gray-100 overflow-x-auto">
+          <table className="w-full text-sm min-w-[640px]">
             <thead className="bg-gray-50 border-b border-gray-100">
               <tr>
                 {['Title', 'Category', 'Priority', 'Status', 'Budget', 'Updated', 'Actions'].map(h => (
